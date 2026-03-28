@@ -6,7 +6,7 @@ Nursery-Connect is a modern, multi-vendor nursery marketplace application built 
 
 Experience the app firsthand by downloading the latest build or previewing it via Expo:
 
-- **Download APK (Android)**: [Link to APK](https://expo.dev/artifacts/eas/9060ea96-3193-486a-9170-393285f3f898.apk) *(Replace with actual link if available)*
+- **Download APK (Android)**: [Link to APK](https://expo.dev/artifacts/eas/9060ea96-3193-486a-9170-393285f3f898.apk) *
 - **Expo Go (Preview)**: [View on Expo](https://expo.dev/projects/nursery-connect)
 
 ---
