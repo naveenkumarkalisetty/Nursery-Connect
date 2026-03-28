@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93968960493",
+    "project_id": "nursery-home-e90af",
+    "storage_bucket": "nursery-home-e90af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93968960493:android:4feee8a96580158539b5e4",
+        "android_client_info": {
+          "package_name": "com.sern_gate.nurseryconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL-VdDfKwg7XDfDNFxKNQzGCk1h79qprI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
