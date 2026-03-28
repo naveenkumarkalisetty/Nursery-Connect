@@ -1,50 +1,96 @@
-# Welcome to your Expo app 👋
+# Nursery-Connect 🌿
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Nursery-Connect is a modern, multi-vendor nursery marketplace application built with **Expo** and **Firebase**. It provides a seamless experience for nursery owners to list their plants and for buyers to discover and purchase them.
 
-## Get started
+## 📱 Try it Out
 
-1. Install dependencies
+Experience the app firsthand by downloading the latest build or previewing it via Expo:
 
-   ```bash
-   npm install
-   ```
+- **Download APK (Android)**: [Link to APK](https://expo.dev/artifacts/eas/9060ea96-3193-486a-9170-393285f3f898.apk) *(Replace with actual link if available)*
+- **Expo Go (Preview)**: [View on Expo](https://expo.dev/projects/nursery-connect)
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## ✨ Key Features
 
-In the output, you'll find options to open the app in a
+- **Multi-Vendor Platform**: Dedicated interfaces for both buyers and nursery sellers.
+- **FCM Push Notifications**: Real-time updates for order status, new orders, and more (implemented via Expo Notifications & Firebase).
+- **True Black Dark Mode**: A premium, OLED-friendly "True Black" theme for enhanced visual comfort.
+- **Nursery Ratings & Reviews**: Comprehensive feedback system for nurseries and products.
+- **Wishlist Management**: Effortlessly save and track your favorite plants.
+- **Smart Search & Filtering**: Category-based filtering and optimized search functionality.
+- **Secure Authentication**: Robust phone-based authentication with OTP using Firebase Auth.
+- **Garden Management**: Personalized "My Garden" space for users.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Tech Stack
 
-## Get a fresh project
+- **Framework**: [Expo](https://expo.dev/) (React Native)
+- **Backend / Database**: [Firebase](https://firebase.google.com/) (Auth, Firestore, Storage)
+- **Styling**: [NativeWind](https://www.nativewind.dev/) (Tailwind CSS for React Native)
+- **Routing**: [Expo Router](https://docs.expo.dev/router/introduction/) (File-based navigation)
+- **Notifications**: [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) with FCM Support.
+- **Storage**: AsyncStorage for local persistence and theme settings.
 
-When you're ready, run:
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (Latest LTS)
+- npm or yarn
+- Expo CLI (`npm install -g expo-cli`)
+- Android Studio / Xcode (for local emulation)
+
+### Installation
+
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/your-username/nursery-connect.git
+    cd nursery-connect
+    ```
+
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **Setup Firebase**:
+    - Place your `google-services.json` (Android) and `GoogleService-Info.plist` (iOS) in the root directory.
+
+4.  **Start the app**:
+    ```bash
+    npx expo start
+    ```
+
+### Development Builds
+
+Since this project uses native modules (Firebase, etc.), it's recommended to use development builds:
 
 ```bash
-npm run reset-project
+# For Android
+npm run android
+
+# For iOS
+npm run ios
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 📂 Project Structure
 
-To learn more about developing your project with Expo, look at the following resources:
+- `src/app/`: Main application routing and screens.
+- `src/components/`: Reusable UI components.
+- `src/context/`: Context providers (Theme, Auth, etc.).
+- `src/services/`: External API and Firebase service configurations.
+- `assets/`: Images, icons, and fonts.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 🤝 Join the Community
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [Expo Documentation](https://docs.expo.dev/)
+- [Firebase Documentation](https://firebase.google.com/docs)
+- [Discord community](https://chat.expo.dev)
